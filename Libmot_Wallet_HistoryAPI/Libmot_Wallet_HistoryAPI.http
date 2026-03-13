@@ -1,0 +1,6 @@
+@Libmot_Wallet_HistoryAPI_HostAddress = http://localhost:5096
+
+GET {{Libmot_Wallet_HistoryAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
